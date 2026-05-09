@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[62848,["/propozice-arabuko-next/_next/static/chunks/0b48ngaatlvfd.js","/propozice-arabuko-next/_next/static/chunks/1461.cywc83h..js"],"ViewportBoundary"]
+3:I[62848,["/propozice-arabuko-next/_next/static/chunks/0b48ngaatlvfd.js","/propozice-arabuko-next/_next/static/chunks/1461.cywc83h..js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ARABUKO s.r.o. — Personální poradenství, účetnictví a outsourcing výroby"}],["$","meta","1",{"name":"description","content":"Personální agentura s 27 obsluhovanými provozy. Dočasné přidělení zaměstnanců, mzdová agenda, výrobní outsourcing, třídění a kontrola kvality. Působnost po celé ČR i Německu."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"irC3R9OjozhMOiYjky4co"}
